@@ -1,0 +1,88 @@
+{
+  "base_url": "https://gilisekotong.com",
+  "total_requests": 1200,
+  "success_requests": 1200,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "wall_seconds": 190.99,
+  "throughput_rps": 6.28,
+  "avg_ms": 5756.68,
+  "min_ms": 527.13,
+  "max_ms": 15731.97,
+  "p90_ms": 8029.54,
+  "p95_ms": 9191.26,
+  "by_route": {
+    "/": {
+      "samples": 150,
+      "avg_ms": 5727.9,
+      "min_ms": 612.25,
+      "max_ms": 12729.33,
+      "p95_ms": 8441.47,
+      "avg_kb": 52.67,
+      "error_rate_pct": 0.0
+    },
+    "/perahu": {
+      "samples": 150,
+      "avg_ms": 5453.88,
+      "min_ms": 527.13,
+      "max_ms": 11207.3,
+      "p95_ms": 7577.11,
+      "avg_kb": 23.05,
+      "error_rate_pct": 0.0
+    },
+    "/perahu/bintang-tawun": {
+      "samples": 150,
+      "avg_ms": 5919.46,
+      "min_ms": 764.96,
+      "max_ms": 12346.8,
+      "p95_ms": 7999.22,
+      "avg_kb": 48.9,
+      "error_rate_pct": 0.0
+    },
+    "/destinasi": {
+      "samples": 150,
+      "avg_ms": 5627.91,
+      "min_ms": 574.43,
+      "max_ms": 9780.77,
+      "p95_ms": 8488.09,
+      "avg_kb": 27.5,
+      "error_rate_pct": 0.0
+    },
+    "/cara-pesan": {
+      "samples": 150,
+      "avg_ms": 5373.34,
+      "min_ms": 655.59,
+      "max_ms": 11471.76,
+      "p95_ms": 8772.81,
+      "avg_kb": 22.62,
+      "error_rate_pct": 0.0
+    },
+    "/kondisi-laut-cuaca": {
+      "samples": 150,
+      "avg_ms": 7644.39,
+      "min_ms": 1920.62,
+      "max_ms": 15731.97,
+      "p95_ms": 10078.12,
+      "avg_kb": 160.24,
+      "error_rate_pct": 0.0
+    },
+    "/tentang-kami": {
+      "samples": 150,
+      "avg_ms": 5126.63,
+      "min_ms": 871.18,
+      "max_ms": 8558.73,
+      "p95_ms": 7269.41,
+      "avg_kb": 26.05,
+      "error_rate_pct": 0.0
+    },
+    "/kontak": {
+      "samples": 150,
+      "avg_ms": 5179.95,
+      "min_ms": 657.48,
+      "max_ms": 10779.21,
+      "p95_ms": 7916.52,
+      "avg_kb": 26.24,
+      "error_rate_pct": 0.0
+    }
+  }
+}

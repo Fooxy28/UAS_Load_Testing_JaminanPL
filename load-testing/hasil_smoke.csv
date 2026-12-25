@@ -1,0 +1,9 @@
+timestamp,vu,loop,route,status,ok,elapsed_ms,size_bytes,error
+1798193906.008,1,1,/,200,True,4649.42,53936,
+1798193910.943,1,1,/perahu,200,True,852.37,23606,
+1798193912.086,1,1,/perahu/bintang-tawun,200,True,1000.51,50076,
+1798193913.337,1,1,/destinasi,200,True,1011.23,28165,
+1798193914.58,1,1,/cara-pesan,200,True,1979.39,23160,
+1798193916.802,1,1,/kondisi-laut-cuaca,200,True,4456.49,163873,
+1798193921.493,1,1,/tentang-kami,200,True,1767.69,26675,
+1798193923.514,1,1,/kontak,200,True,821.72,26866,
